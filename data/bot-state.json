@@ -4,11 +4,11 @@
   "AVAX-USD": {
    "last": {
     "action": "SELL",
-    "score": -35.995148162193516,
-    "price": 5.55775,
-    "at": 1798838150502,
-    "pUp": 0.3768059589110111,
-    "auc": 0.594124251497006,
+    "score": -48.66697174517989,
+    "price": 5.34615,
+    "at": 1798857463152,
+    "pUp": 0.4280963881327735,
+    "auc": 0.5942982456140351,
     "risk": 8.6
    },
    "pending": {}
@@ -16,23 +16,23 @@
   "LINK-USD": {
    "last": {
     "action": "SELL",
-    "score": -43.480977539148384,
-    "price": 7.3897,
-    "at": 1798838150502,
-    "pUp": 0.48029820693877967,
-    "auc": 0.5788177339901478,
+    "score": -38.63614724589942,
+    "price": 7.18423,
+    "at": 1798857463152,
+    "pUp": 0.4993272993620582,
+    "auc": 0.5749706227967097,
     "risk": 8
    },
    "pending": {}
   },
   "SOL-USD": {
    "last": {
-    "action": "HOLD",
-    "score": -8.322660866207753,
-    "price": 59.806,
-    "at": 1798838150502,
-    "pUp": 0.3774969751072665,
-    "auc": 0.6922642574816488,
+    "action": "SELL",
+    "score": -30.82293591606543,
+    "price": 58.0745,
+    "at": 1798857463152,
+    "pUp": 0.5001878787708297,
+    "auc": 0.6988142292490118,
     "risk": 8.2
    },
    "pending": {}
@@ -40,23 +40,23 @@
   "ETH-USD": {
    "last": {
     "action": "SELL",
-    "score": -18.960776305518152,
-    "price": 1586.29,
-    "at": 1798838150502,
-    "pUp": 0.45742178651015564,
-    "auc": 0.7213749553199095,
+    "score": -23.343928289857896,
+    "price": 1545.5245,
+    "at": 1798857463152,
+    "pUp": 0.48279560572615604,
+    "auc": 0.7175026808054331,
     "risk": 8
    },
    "pending": {}
   },
   "LTC-USD": {
    "last": {
-    "action": "HOLD",
-    "score": -29.81491575130558,
-    "price": 40.1125,
-    "at": 1798838150502,
-    "pUp": 0.5296293015861157,
-    "auc": 0.6863689776733255,
+    "action": "SELL",
+    "score": -35.84026857577724,
+    "price": 38.84,
+    "at": 1798857463152,
+    "pUp": 0.48408113841624373,
+    "auc": 0.6835629341810903,
     "risk": 7.8
    },
    "pending": {}
@@ -64,35 +64,35 @@
   "BTC-USD": {
    "last": {
     "action": "SELL",
-    "score": -24.39950586094883,
-    "price": 48371.67,
-    "at": 1798838150502,
-    "pUp": 0.4960894897079727,
-    "auc": 0.4910432033719705,
-    "risk": 7.2
+    "score": -36.83217771798074,
+    "price": 47265.494,
+    "at": 1798857463152,
+    "pUp": 0.5365394768039422,
+    "auc": 0.48416608022519353,
+    "risk": 7.3
    },
    "pending": {}
   },
   "BNB-USD": {
    "last": {
     "action": "SELL",
-    "score": -31.539392264039712,
-    "price": 458.97,
-    "at": 1798838150502,
-    "pUp": 0.5001744183587905,
-    "auc": 0.32969924812030077,
-    "risk": 6.5
+    "score": -38.723189650521235,
+    "price": 448.66,
+    "at": 1798857463152,
+    "pUp": 0.4399901043954645,
+    "auc": 0.3090225563909774,
+    "risk": 7.2
    },
    "pending": {}
   },
   "XRP-USD": {
    "last": {
     "action": "SELL",
-    "score": -37.06992251825921,
-    "price": 0.74228,
-    "at": 1798838150502,
-    "pUp": 0.5099395049121922,
-    "auc": 0.49015695663740355,
+    "score": -39.450968908542094,
+    "price": 0.7235255,
+    "at": 1798857463152,
+    "pUp": 0.5046614822922232,
+    "auc": 0.4789825970548862,
     "risk": 8.5
    },
    "pending": {}
@@ -100,23 +100,23 @@
   "ADA-USD": {
    "last": {
     "action": "SELL",
-    "score": -43.03772971312019,
-    "price": 0.125209,
-    "at": 1798838150502,
-    "pUp": 0.6474054181291267,
-    "auc": 0.7286713286713287,
-    "risk": 8.5
+    "score": -43.940985604644865,
+    "price": 0.1207855,
+    "at": 1798857463152,
+    "pUp": 0.6277461201087025,
+    "auc": 0.731404958677686,
+    "risk": 8.4
    },
    "pending": {}
   },
   "DOGE-USD": {
    "last": {
     "action": "SELL",
-    "score": -44.65797833526622,
-    "price": 0.0449011,
-    "at": 1798838150502,
-    "pUp": 0.4665739270706696,
-    "auc": 0.6265022137887413,
+    "score": -49.58907738550105,
+    "price": 0.04393415,
+    "at": 1798857463152,
+    "pUp": 0.5201041866249204,
+    "auc": 0.6251589117721841,
     "risk": 8.6
    },
    "pending": {}
@@ -420,6 +420,14 @@
   }
  },
  "alerts": [
+  {
+   "at": 1798857463152,
+   "symbol": "(digest)",
+   "action": "DIGEST",
+   "title": "📊 TradeGuide daily digest — 2027-01-01",
+   "body": "Scanned 10 symbols.\n\n🪙 CRYPTO — 10 scanned · 0 buy · 10 sell\n• No setups passed the evidence checks.\n\nOpen bot alerts:\n• V from 409.40 → +6.1%\n• COST from 1,047.70 → +0.4%\n• PLTR from 212.92 → -1.1%\n• QQQ from 677.90 → -2.3%\n• AVGO from 388.94 → -0.5%\n\nOverall bot record: 12 closed alerts, 0% winners, avg -6.8%.\n\nEducational signals, not financial advice.",
+   "delivered": []
+  },
   {
    "at": 1798836798283,
    "symbol": "AAPL",
@@ -1279,604 +1287,15 @@
    "setup": "pullback"
   }
  ],
- "lastRun": 1798838150502,
+ "lastRun": 1798857463152,
  "lastReport": {
-  "at": 1798838147871,
+  "at": 1798857461795,
   "classes": [
-   "stock",
    "crypto"
   ],
-  "scanned": 27,
+  "scanned": 10,
   "errors": [],
   "decisions": [
-   {
-    "symbol": "PLTR",
-    "name": "PLTR",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "BUY",
-    "score": 35.79801154003519,
-    "buyLine": 20,
-    "sellLine": -10,
-    "price": 210.54,
-    "pUp": 0.5690558342165313,
-    "auc": 0.542740414833438,
-    "analogsP": 0.5903083700440529,
-    "analogsN": 227,
-    "analogsMean": 0.018300303907185327,
-    "oosRet": 0.11410213456966245,
-    "oosBh": 0.5134785421608796,
-    "oosTrades": 4,
-    "risk": 5.4,
-    "riskLevel": "High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": false
-     }
-    ],
-    "reason": "Signal 36 ≥ learned buy line 20, 2/3 evidence checks agree, risk 5.4/10.",
-    "demo": false
-   },
-   {
-    "symbol": "AVGO",
-    "name": "AVGO",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "WATCH",
-    "score": 35.08444066166963,
-    "buyLine": 20,
-    "sellLine": -10,
-    "price": 386.85,
-    "pUp": 0.648591889996485,
-    "auc": 0.5260522609920201,
-    "analogsP": 0.5876777251184834,
-    "analogsN": 211,
-    "analogsMean": 0.012662774299672906,
-    "oosRet": -0.24266937041662773,
-    "oosBh": -0.07325779172555869,
-    "oosTrades": 6,
-    "risk": 4.9,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "Signal is bullish but only 1/3 evidence checks agree.",
-    "demo": false
-   },
-   {
-    "symbol": "AMZN",
-    "name": "AMZN",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "WATCH",
-    "score": 29.889078808061832,
-    "buyLine": 10,
-    "sellLine": -10,
-    "price": 270.02,
-    "pUp": 0.42717804164550005,
-    "auc": 0.6776190476190476,
-    "analogsP": 0.4536082474226804,
-    "analogsN": 194,
-    "analogsMean": -0.007360978105114587,
-    "oosRet": -0.27013200662611214,
-    "oosBh": 0.01871274428431291,
-    "oosTrades": 11,
-    "risk": 2.9,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "Signal is bullish but only 0/3 evidence checks agree.",
-    "demo": false
-   },
-   {
-    "symbol": "V",
-    "name": "V",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 24.23304613558594,
-    "buyLine": 40,
-    "sellLine": -10,
-    "price": 434.24,
-    "pUp": 0.5243010908375125,
-    "auc": 0.6016483516483516,
-    "analogsP": 0.5133928571428571,
-    "analogsN": 224,
-    "analogsMean": 0.002399234011787704,
-    "oosRet": 0.06238682866334622,
-    "oosBh": 0.316517099199612,
-    "oosTrades": 6,
-    "risk": 2.2,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": true,
-      "bear": false
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "META",
-    "name": "META",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "WATCH",
-    "score": 22.021957731311876,
-    "buyLine": 10,
-    "sellLine": -30,
-    "price": 703.13,
-    "pUp": 0.49748804911948447,
-    "auc": 0.6248433583959899,
-    "analogsP": 0.4311377245508982,
-    "analogsN": 167,
-    "analogsMean": -0.007169064550193307,
-    "oosRet": 0.19379569079882342,
-    "oosBh": 0.1490742102596787,
-    "oosTrades": 4,
-    "risk": 3.6,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "rules",
-      "pass": true,
-      "bear": false
-     }
-    ],
-    "reason": "Signal is bullish but only 1/3 evidence checks agree.",
-    "demo": false
-   },
-   {
-    "symbol": "TSLA",
-    "name": "TSLA",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 18.06511893947981,
-    "buyLine": 20,
-    "sellLine": -30,
-    "price": 389.99,
-    "pUp": 0.23273101156629952,
-    "auc": 0.5909019607843137,
-    "analogsP": 0.4625,
-    "analogsN": 240,
-    "analogsMean": -0.00006583476258751562,
-    "oosRet": -0.3378189401665034,
-    "oosBh": 0.021906034640882588,
-    "oosTrades": 7,
-    "risk": 4.6,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "COST",
-    "name": "COST",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 16.69695748210207,
-    "buyLine": 20,
-    "sellLine": -20,
-    "price": 1051.37,
-    "pUp": 0.47032209935739266,
-    "auc": 0.5155493045788404,
-    "analogsP": 0.4745762711864407,
-    "analogsN": 177,
-    "analogsMean": 0.002489021201020103,
-    "oosRet": -0.02837555178792439,
-    "oosBh": 0.036312381102579394,
-    "oosTrades": 6,
-    "risk": 2.1,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "AMD",
-    "name": "AMD",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 4.74463118444823,
-    "buyLine": 10,
-    "sellLine": -30,
-    "price": 466.37,
-    "pUp": 0.6012663400126635,
-    "auc": 0.4766604010025063,
-    "analogsP": 0.49489795918367346,
-    "analogsN": 196,
-    "analogsMean": 0.022544659560148582,
-    "oosRet": -0.34562522976519205,
-    "oosBh": 0.3156083387401618,
-    "oosTrades": 6,
-    "risk": 6.2,
-    "riskLevel": "High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "MSFT",
-    "name": "MSFT",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 1.4251539272522207,
-    "buyLine": 30,
-    "sellLine": -20,
-    "price": 457.31,
-    "pUp": 0.6189456338937075,
-    "auc": 0.49362305148795466,
-    "analogsP": 0.47317073170731705,
-    "analogsN": 205,
-    "analogsMean": 0.0035271254734958015,
-    "oosRet": -0.0803330588128206,
-    "oosBh": 0.12146255333758416,
-    "oosTrades": 3,
-    "risk": 3.1,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "NFLX",
-    "name": "NFLX",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": 0.0007419472633696245,
-    "buyLine": 40,
-    "sellLine": -10,
-    "price": 62.34,
-    "pUp": 0.4473685515548658,
-    "auc": 0.6979217803960072,
-    "analogsP": 0.45930232558139533,
-    "analogsN": 172,
-    "analogsMean": 0.005064958861136048,
-    "oosRet": 0,
-    "oosBh": -0.33404550795855137,
-    "oosTrades": 0,
-    "risk": 3.9,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": false
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "SOL-USD",
-    "name": "SOL / USD",
-    "assetClass": "crypto",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": -8.322660866207753,
-    "buyLine": 10,
-    "sellLine": -10,
-    "price": 59.806,
-    "pUp": 0.3774969751072665,
-    "auc": 0.6922642574816488,
-    "analogsP": 0.4548872180451128,
-    "analogsN": 266,
-    "analogsMean": 0.0010965232361620702,
-    "oosRet": 0.2943195670678116,
-    "oosBh": -0.16065582973408232,
-    "oosTrades": 5,
-    "risk": 8.2,
-    "riskLevel": "Very High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": true,
-      "bear": false
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "AAPL",
-    "name": "AAPL",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -13.928559403970125,
-    "buyLine": 30,
-    "sellLine": -10,
-    "price": 337.33,
-    "pUp": 0.662243160674165,
-    "auc": 0.45686371915880114,
-    "analogsP": 0.5870646766169154,
-    "analogsN": 201,
-    "analogsMean": 0.00994757190510754,
-    "oosRet": 0.15336211584575188,
-    "oosBh": 0.24315459738345302,
-    "oosTrades": 4,
-    "risk": 2.1,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": true,
-      "bear": false
-     }
-    ],
-    "reason": "Signal -14 ≤ learned sell line -10.",
-    "demo": false
-   },
-   {
-    "symbol": "GOOGL",
-    "name": "GOOGL",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": -17.19668555371843,
-    "buyLine": 10,
-    "sellLine": -20,
-    "price": 281.25,
-    "pUp": 0.7212794200412502,
-    "auc": 0.4225865209471767,
-    "analogsP": 0.5,
-    "analogsN": 174,
-    "analogsMean": 0.0009374337152707038,
-    "oosRet": -0.19533029685094294,
-    "oosBh": -0.26910083160083165,
-    "oosTrades": 6,
-    "risk": 3.4,
-    "riskLevel": "Moderate",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "QQQ",
-    "name": "QQQ",
-    "assetClass": "etf",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": -18.05115770848561,
-    "buyLine": 10,
-    "sellLine": -20,
-    "price": 662.52,
-    "pUp": 0.738830818106084,
-    "auc": 0.584744421585694,
-    "analogsP": 0.5591397849462365,
-    "analogsN": 186,
-    "analogsMean": 0.004553856988232949,
-    "oosRet": -0.13675581680333826,
-    "oosBh": -0.00781741396351876,
-    "oosTrades": 5,
-    "risk": 2.3,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
    {
     "symbol": "ETH-USD",
     "name": "ETH / USD",
@@ -1885,17 +1304,17 @@
     "source": "list",
     "held": false,
     "action": "SELL",
-    "score": -18.960776305518152,
+    "score": -23.343928289857896,
     "buyLine": 10,
     "sellLine": -10,
-    "price": 1586.29,
-    "pUp": 0.45742178651015564,
-    "auc": 0.7213749553199095,
-    "analogsP": 0.4599406528189911,
-    "analogsN": 337,
-    "analogsMean": 0.008806102808777132,
+    "price": 1545.5245,
+    "pUp": 0.48279560572615604,
+    "auc": 0.7175026808054331,
+    "analogsP": 0.4662576687116564,
+    "analogsN": 326,
+    "analogsMean": -0.012670615246380364,
     "oosRet": 0.1730068064963246,
-    "oosBh": -0.2319000509874769,
+    "oosBh": -0.26710747007422697,
     "oosTrades": 7,
     "risk": 8,
     "riskLevel": "Very High",
@@ -1916,72 +1335,30 @@
       "bear": false
      }
     ],
-    "reason": "Signal -19 ≤ learned sell line -10.",
+    "reason": "Signal -23 ≤ learned sell line -10.",
     "demo": false
    },
    {
-    "symbol": "SPY",
-    "name": "SPY",
-    "assetClass": "etf",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": -20.103972209160382,
-    "buyLine": 20,
-    "sellLine": -30,
-    "price": 723.41,
-    "pUp": 0.5736077557311509,
-    "auc": 0.6006274509803922,
-    "analogsP": 0.6363636363636364,
-    "analogsN": 77,
-    "analogsMean": 0.012396148976693453,
-    "oosRet": -0.03307822125375226,
-    "oosBh": 0.0066095232794367575,
-    "oosTrades": 3,
-    "risk": 1.6,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "BTC-USD",
-    "name": "BTC / USD",
+    "symbol": "SOL-USD",
+    "name": "SOL / USD",
     "assetClass": "crypto",
     "cryptoLinked": false,
     "source": "list",
     "held": false,
     "action": "SELL",
-    "score": -24.39950586094883,
-    "buyLine": 40,
+    "score": -30.82293591606543,
+    "buyLine": 10,
     "sellLine": -10,
-    "price": 48371.67,
-    "pUp": 0.4960894897079727,
-    "auc": 0.4910432033719705,
-    "analogsP": 0.5059760956175299,
-    "analogsN": 251,
-    "analogsMean": -0.0030624017991930457,
-    "oosRet": 0.23286972801627903,
-    "oosBh": -0.2812813462768553,
-    "oosTrades": 1,
-    "risk": 7.2,
+    "price": 58.0745,
+    "pUp": 0.5001878787708297,
+    "auc": 0.6988142292490118,
+    "analogsP": 0.4663677130044843,
+    "analogsN": 223,
+    "analogsMean": -0.012963047318902162,
+    "oosRet": 0.2943195670678116,
+    "oosBh": -0.21462573534383655,
+    "oosTrades": 5,
+    "risk": 8.2,
     "riskLevel": "Very High",
     "evidence": [
      {
@@ -1996,137 +1373,11 @@
      },
      {
       "key": "rules",
-      "pass": false,
-      "bear": false
-     }
-    ],
-    "reason": "Signal -24 ≤ learned sell line -10.",
-    "demo": false
-   },
-   {
-    "symbol": "NVDA",
-    "name": "NVDA",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -24.4335521864495,
-    "buyLine": 40,
-    "sellLine": -10,
-    "price": 134.85,
-    "pUp": 0.8720336017331063,
-    "auc": 0.6702834008097166,
-    "analogsP": 0.6,
-    "analogsN": 90,
-    "analogsMean": 0.0032055422244551155,
-    "oosRet": -0.07302861374566405,
-    "oosBh": -0.32429723906398755,
-    "oosTrades": 3,
-    "risk": 5.4,
-    "riskLevel": "High",
-    "evidence": [
-     {
-      "key": "model",
       "pass": true,
       "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
      }
     ],
-    "reason": "Signal -24 ≤ learned sell line -10.",
-    "demo": false
-   },
-   {
-    "symbol": "JPM",
-    "name": "JPM",
-    "assetClass": "stock",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "HOLD",
-    "score": -25.45597554128352,
-    "buyLine": 20,
-    "sellLine": -30,
-    "price": 305.29,
-    "pUp": 0.6088692273265481,
-    "auc": 0.6280668854508517,
-    "analogsP": 0.5263157894736842,
-    "analogsN": 76,
-    "analogsMean": 0.01364544590828885,
-    "oosRet": -0.021531324589537548,
-    "oosBh": -0.0253487852376848,
-    "oosTrades": 5,
-    "risk": 2.3,
-    "riskLevel": "Low",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "COIN",
-    "name": "COIN",
-    "assetClass": "stock",
-    "cryptoLinked": true,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -28.433664033440998,
-    "buyLine": 10,
-    "sellLine": -30,
-    "price": 94.46,
-    "pUp": 0.41924764742535353,
-    "auc": 0.645979492714517,
-    "analogsP": 0.4263157894736842,
-    "analogsN": 190,
-    "analogsMean": -0.022688269854080685,
-    "oosRet": -0.27267594054279887,
-    "oosBh": -0.4969377429834373,
-    "oosTrades": 5,
-    "risk": 7,
-    "riskLevel": "High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "3/3 evidence checks are bearish.",
+    "reason": "Signal -31 ≤ learned sell line -10.",
     "demo": false
    },
    {
@@ -2136,18 +1387,18 @@
     "cryptoLinked": false,
     "source": "list",
     "held": false,
-    "action": "HOLD",
-    "score": -29.81491575130558,
+    "action": "SELL",
+    "score": -35.84026857577724,
     "buyLine": 20,
     "sellLine": -30,
-    "price": 40.1125,
-    "pUp": 0.5296293015861157,
-    "auc": 0.6863689776733255,
-    "analogsP": 0.5340136054421769,
-    "analogsN": 294,
-    "analogsMean": 0.003996701487306927,
+    "price": 38.84,
+    "pUp": 0.48408113841624373,
+    "auc": 0.6835629341810903,
+    "analogsP": 0.5358361774744027,
+    "analogsN": 293,
+    "analogsMean": 0.004449921463176961,
     "oosRet": 0.17420288915542992,
-    "oosBh": -0.25120218334416056,
+    "oosBh": -0.28211668376352717,
     "oosTrades": 2,
     "risk": 7.8,
     "riskLevel": "Very High",
@@ -2168,114 +1419,30 @@
       "bear": false
      }
     ],
-    "reason": "No edge right now.",
-    "demo": false
-   },
-   {
-    "symbol": "BNB-USD",
-    "name": "BNB / USD",
-    "assetClass": "crypto",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -31.539392264039712,
-    "buyLine": 30,
-    "sellLine": -30,
-    "price": 458.97,
-    "pUp": 0.5001744183587905,
-    "auc": 0.32969924812030077,
-    "analogsP": 0.47244094488188976,
-    "analogsN": 127,
-    "analogsMean": -0.020957199501691105,
-    "oosRet": -0.02781437854393176,
-    "oosBh": -0.3672172282578724,
-    "oosTrades": 2,
-    "risk": 6.5,
-    "riskLevel": "High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": true
-     }
-    ],
-    "reason": "Signal -32 ≤ learned sell line -30.",
-    "demo": false
-   },
-   {
-    "symbol": "AVAX-USD",
-    "name": "AVAX / USD",
-    "assetClass": "crypto",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -35.995148162193516,
-    "buyLine": 40,
-    "sellLine": -30,
-    "price": 5.55775,
-    "pUp": 0.3768059589110111,
-    "auc": 0.594124251497006,
-    "analogsP": 0.45738636363636365,
-    "analogsN": 352,
-    "analogsMean": -0.008934828554120299,
-    "oosRet": 0.2112106573093251,
-    "oosBh": -0.3814901660525434,
-    "oosTrades": 1,
-    "risk": 8.6,
-    "riskLevel": "Extreme",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": false
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": false
-     }
-    ],
     "reason": "Signal -36 ≤ learned sell line -30.",
     "demo": false
    },
    {
-    "symbol": "XRP-USD",
-    "name": "XRP / USD",
+    "symbol": "BTC-USD",
+    "name": "BTC / USD",
     "assetClass": "crypto",
     "cryptoLinked": false,
     "source": "list",
     "held": false,
     "action": "SELL",
-    "score": -37.06992251825921,
-    "buyLine": 20,
+    "score": -36.83217771798074,
+    "buyLine": 40,
     "sellLine": -10,
-    "price": 0.74228,
-    "pUp": 0.5099395049121922,
-    "auc": 0.49015695663740355,
-    "analogsP": 0.4930555555555556,
-    "analogsN": 288,
-    "analogsMean": 0.011347442473381887,
-    "oosRet": -0.05151256127628323,
-    "oosBh": -0.43556714749560865,
-    "oosTrades": 6,
-    "risk": 8.5,
+    "price": 47265.494,
+    "pUp": 0.5365394768039422,
+    "auc": 0.48416608022519353,
+    "analogsP": 0.503968253968254,
+    "analogsN": 252,
+    "analogsMean": -0.003115779730869883,
+    "oosRet": 0.23286972801627903,
+    "oosBh": -0.31509969495338885,
+    "oosTrades": 1,
+    "risk": 7.3,
     "riskLevel": "Very High",
     "evidence": [
      {
@@ -2291,52 +1458,10 @@
      {
       "key": "rules",
       "pass": false,
-      "bear": true
+      "bear": false
      }
     ],
     "reason": "Signal -37 ≤ learned sell line -10.",
-    "demo": false
-   },
-   {
-    "symbol": "ADA-USD",
-    "name": "ADA / USD",
-    "assetClass": "crypto",
-    "cryptoLinked": false,
-    "source": "list",
-    "held": false,
-    "action": "SELL",
-    "score": -43.03772971312019,
-    "buyLine": 10,
-    "sellLine": -30,
-    "price": 0.125209,
-    "pUp": 0.6474054181291267,
-    "auc": 0.7286713286713287,
-    "analogsP": 0.3333333333333333,
-    "analogsN": 90,
-    "analogsMean": -0.04454715059872444,
-    "oosRet": -0.15524997724807132,
-    "oosBh": -0.46042232277526407,
-    "oosTrades": 1,
-    "risk": 8.5,
-    "riskLevel": "Very High",
-    "evidence": [
-     {
-      "key": "model",
-      "pass": true,
-      "bear": false
-     },
-     {
-      "key": "analogs",
-      "pass": false,
-      "bear": true
-     },
-     {
-      "key": "rules",
-      "pass": false,
-      "bear": false
-     }
-    ],
-    "reason": "Signal -43 ≤ learned sell line -30.",
     "demo": false
    },
    {
@@ -2347,17 +1472,17 @@
     "source": "list",
     "held": false,
     "action": "SELL",
-    "score": -43.480977539148384,
+    "score": -38.63614724589942,
     "buyLine": 40,
     "sellLine": -10,
-    "price": 7.3897,
-    "pUp": 0.48029820693877967,
-    "auc": 0.5788177339901478,
+    "price": 7.18423,
+    "pUp": 0.4993272993620582,
+    "auc": 0.5749706227967097,
     "analogsP": 0.5309446254071661,
     "analogsN": 307,
-    "analogsMean": 0.004926023800851416,
+    "analogsMean": 0.0052849488850394,
     "oosRet": 0.33060224391851567,
-    "oosBh": -0.14973254033181327,
+    "oosBh": -0.18530534762329742,
     "oosTrades": 2,
     "risk": 8,
     "riskLevel": "Very High",
@@ -2378,7 +1503,175 @@
       "bear": false
      }
     ],
-    "reason": "Signal -43 ≤ learned sell line -10.",
+    "reason": "Signal -39 ≤ learned sell line -10.",
+    "demo": false
+   },
+   {
+    "symbol": "BNB-USD",
+    "name": "BNB / USD",
+    "assetClass": "crypto",
+    "cryptoLinked": false,
+    "source": "list",
+    "held": false,
+    "action": "SELL",
+    "score": -38.723189650521235,
+    "buyLine": 30,
+    "sellLine": -30,
+    "price": 448.66,
+    "pUp": 0.4399901043954645,
+    "auc": 0.3090225563909774,
+    "analogsP": 0.46875,
+    "analogsN": 128,
+    "analogsMean": -0.021034414707551515,
+    "oosRet": -0.02781437854393176,
+    "oosBh": -0.378260026052493,
+    "oosTrades": 2,
+    "risk": 7.2,
+    "riskLevel": "Very High",
+    "evidence": [
+     {
+      "key": "model",
+      "pass": false,
+      "bear": false
+     },
+     {
+      "key": "analogs",
+      "pass": false,
+      "bear": false
+     },
+     {
+      "key": "rules",
+      "pass": false,
+      "bear": true
+     }
+    ],
+    "reason": "Signal -39 ≤ learned sell line -30.",
+    "demo": false
+   },
+   {
+    "symbol": "XRP-USD",
+    "name": "XRP / USD",
+    "assetClass": "crypto",
+    "cryptoLinked": false,
+    "source": "list",
+    "held": false,
+    "action": "SELL",
+    "score": -39.450968908542094,
+    "buyLine": 20,
+    "sellLine": -10,
+    "price": 0.7235255,
+    "pUp": 0.5046614822922232,
+    "auc": 0.4789825970548862,
+    "analogsP": 0.4913494809688581,
+    "analogsN": 289,
+    "analogsMean": 0.011082267898425063,
+    "oosRet": -0.05151256127628323,
+    "oosBh": -0.45414900037721606,
+    "oosTrades": 6,
+    "risk": 8.5,
+    "riskLevel": "Very High",
+    "evidence": [
+     {
+      "key": "model",
+      "pass": false,
+      "bear": false
+     },
+     {
+      "key": "analogs",
+      "pass": false,
+      "bear": false
+     },
+     {
+      "key": "rules",
+      "pass": false,
+      "bear": true
+     }
+    ],
+    "reason": "Signal -39 ≤ learned sell line -10.",
+    "demo": false
+   },
+   {
+    "symbol": "ADA-USD",
+    "name": "ADA / USD",
+    "assetClass": "crypto",
+    "cryptoLinked": false,
+    "source": "list",
+    "held": false,
+    "action": "SELL",
+    "score": -43.940985604644865,
+    "buyLine": 10,
+    "sellLine": -30,
+    "price": 0.1207855,
+    "pUp": 0.6277461201087025,
+    "auc": 0.731404958677686,
+    "analogsP": 0.32967032967032966,
+    "analogsN": 91,
+    "analogsMean": -0.044625584973549924,
+    "oosRet": -0.15524997724807132,
+    "oosBh": -0.47948502477914245,
+    "oosTrades": 1,
+    "risk": 8.4,
+    "riskLevel": "Very High",
+    "evidence": [
+     {
+      "key": "model",
+      "pass": true,
+      "bear": false
+     },
+     {
+      "key": "analogs",
+      "pass": false,
+      "bear": true
+     },
+     {
+      "key": "rules",
+      "pass": false,
+      "bear": false
+     }
+    ],
+    "reason": "Signal -44 ≤ learned sell line -30.",
+    "demo": false
+   },
+   {
+    "symbol": "AVAX-USD",
+    "name": "AVAX / USD",
+    "assetClass": "crypto",
+    "cryptoLinked": false,
+    "source": "list",
+    "held": false,
+    "action": "SELL",
+    "score": -48.66697174517989,
+    "buyLine": 40,
+    "sellLine": -30,
+    "price": 5.34615,
+    "pUp": 0.4280963881327735,
+    "auc": 0.5942982456140351,
+    "analogsP": 0.4586894586894587,
+    "analogsN": 351,
+    "analogsMean": -0.008502657732509597,
+    "oosRet": 0.2112106573093251,
+    "oosBh": -0.4102703403315343,
+    "oosTrades": 1,
+    "risk": 8.6,
+    "riskLevel": "Extreme",
+    "evidence": [
+     {
+      "key": "model",
+      "pass": false,
+      "bear": true
+     },
+     {
+      "key": "analogs",
+      "pass": false,
+      "bear": false
+     },
+     {
+      "key": "rules",
+      "pass": false,
+      "bear": false
+     }
+    ],
+    "reason": "Signal -49 ≤ learned sell line -30.",
     "demo": false
    },
    {
@@ -2389,17 +1682,17 @@
     "source": "list",
     "held": false,
     "action": "SELL",
-    "score": -44.65797833526622,
+    "score": -49.58907738550105,
     "buyLine": 10,
     "sellLine": -30,
-    "price": 0.0449011,
-    "pUp": 0.4665739270706696,
-    "auc": 0.6265022137887413,
-    "analogsP": 0.3762135922330097,
-    "analogsN": 412,
-    "analogsMean": -0.01835718696268626,
+    "price": 0.04393415,
+    "pUp": 0.5201041866249204,
+    "auc": 0.6251589117721841,
+    "analogsP": 0.3771289537712895,
+    "analogsN": 411,
+    "analogsMean": -0.018066765575238362,
     "oosRet": 0.09179354516442917,
-    "oosBh": -0.5121797264036304,
+    "oosBh": -0.5241573219292066,
     "oosTrades": 3,
     "risk": 8.6,
     "riskLevel": "Extreme",
@@ -2420,15 +1713,22 @@
       "bear": false
      }
     ],
-    "reason": "Signal -45 ≤ learned sell line -30.",
+    "reason": "Signal -50 ≤ learned sell line -30.",
     "demo": false
    }
   ],
   "ideas": [],
-  "sent": [],
+  "sent": [
+   {
+    "symbol": "(digest)",
+    "action": "DIGEST",
+    "title": "📊 TradeGuide daily digest — 2027-01-01",
+    "delivered": []
+   }
+  ],
   "store": "file",
   "dryRun": false,
-  "ms": 2661
+  "ms": 1385
  },
- "lastDigestDay": "2026-12-31"
+ "lastDigestDay": "2027-01-01"
 }
